@@ -1,0 +1,33 @@
+
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compilar Interface SDL3",
+            "type": "shell",
+            "command": "C:/MinGW/bin/gcc.exe",
+            "args": [
+                "-g",
+                "${workspaceFolder}/src/main.c",
+                "${workspaceFolder}/src/deque.c",
+                "-o",
+                "${workspaceFolder}/interface.exe",
+                "-I",
+                "${workspaceFolder}/src",
+                "-I",
+                "${workspaceFolder}/SDL3-3.4.22/i686-w64-mingw32/include",
+                "-L",
+                "${workspaceFolder}/SDL3-3.4.22/i686-w64-mingw32/lib",
+                "-lSDL3"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": ["$gcc"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
